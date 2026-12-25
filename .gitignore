@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+private/
+results*/
+*.csv
+!data/synthetic.csv
+*.xls*
+*.pdf
+.DS_Store
